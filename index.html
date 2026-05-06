@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect to Internet</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #d6e3f3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .window {
+            width: 380px;
+            background-color: #ffffff;
+            border: 2px solid #a0a0a0;
+            box-shadow: 4px 4px #808080;
+        }
+        .title-bar {
+            background: #0a64a4;
+            color: white;
+            padding: 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .content {
+            padding: 16px;
+            font-size: 12px;
+        }
+        .content label {
+            display: block;
+            margin-bottom: 6px;
+        }
+        .content input[type="text"],
+        .content input[type="password"],
+        .content select {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 12px;
+            border: 1px solid #808080;
+        }
+        .content .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .content .checkbox-group input {
+            margin-right: 6px;
+        }
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 16px;
+        }
+        .button-group button {
+            background-color: #e0e0e0;
+            border: 1px solid #808080;
+            padding: 6px 12px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .button-group button:hover {
+            background-color: #c0c0c0;
+        }
+    </style>
+</head>
+<body>
+    <div class="window">
+        <div class="title-bar">
+            Connect Easystreet
+        </div>
+        <div class="content">
+            <label for="username">User name:</label>
+            <input type="text" id="username" placeholder="username">
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="password">
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="save-credentials">
+                <label for="save-credentials">Save this user name and password</label>
+            </div>
+            
+            <div class="checkbox-group">
+                <input type="radio" name="user-type" id="me-only" checked>
+                <label for="me-only">Me only</label>
+            </div>
+            <div class="checkbox-group">
+                <input type="radio" name="user-type" id="anyone">
+                <label for="anyone">Anyone who uses this computer</label>
+            </div>
+            
+            <label for="dial">Dial:</label>
+            <select id="dial">
+                <option value="503-677-2100">503-677-2100</option>
+                <option value="503-677-2200">503-677-2200</option>
+            </select>
+            
+            <div class="button-group">
+                <a href="DIAL.html">
+                <button>Dial</button>
+                </a>
+                
+                <button>Cancel</button>
+                <button>Properties</button>
+                <button>Help</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
